@@ -307,6 +307,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -344,4 +345,8 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
