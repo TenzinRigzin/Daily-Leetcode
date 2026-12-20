@@ -121,6 +121,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2104-sum-of-subarray-ranges](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3364-minimum-positive-sum-subarray](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -138,6 +139,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | ------- |
 | [0020-valid-parentheses](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0020-valid-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2104-sum-of-subarray-ranges](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Queue
@@ -330,6 +332,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
