@@ -134,6 +134,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | [0013-roman-to-integer](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [2262-total-appeal-of-a-string](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -198,6 +199,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -237,6 +239,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | [0005-longest-palindromic-substring](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0022-generate-parentheses) |
+| [2262-total-appeal-of-a-string](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Greedy
 |  |
