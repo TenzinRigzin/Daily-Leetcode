@@ -124,6 +124,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | [2104-sum-of-subarray-ranges](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3364-minimum-positive-sum-subarray](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
@@ -241,6 +242,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 | [0022-generate-parentheses](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0022-generate-parentheses) |
 | [2262-total-appeal-of-a-string](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Greedy
 |  |
 | ------- |
@@ -303,6 +305,7 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/0029-divide-two-integers) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -358,4 +361,13 @@ Hard    : ░░░░░░░░░░░░░░░░   0
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/2076-process-restricted-friend-requests) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TenzinRigzin/Daily-Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
